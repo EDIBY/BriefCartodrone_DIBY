@@ -26,7 +26,7 @@ const analyseSol = {
   phosphore: null,         // nombre : phosphore assimilable, en kg P2O5/ha
   potassium: null,         // nombre : potassium échangeable, en kg K2O/ha
   matiereOrganique: null,  // nombre : matière organique, en % (environ carbone organique × 1,72)
-  texture: null            // texte : une des textures de la liste ci-dessous
+  texture: "sablo-limoneuse"          // texte : une des textures de la liste ci-dessous
 };
 
 // Textures possibles : écrivez-les TOUJOURS avec ces mots exacts, dans
