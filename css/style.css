@@ -18,10 +18,16 @@
    ========================================================= */
 
 /* ===== VARIABLES : charte graphique ===== */
-
+:root {
+  couleurbarrenavigation : #5A5A5A;
+}
 
 /* ===== BASE ===== */
-
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 /* ===== EN-TÊTE ET MENU ===== */
 
