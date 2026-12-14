@@ -19,7 +19,7 @@
 const analyseSol = {
   parcelle: null,          // texte : nom ou lieu de la parcelle
   surfaceHa: null,         // nombre : surface mesurée par drone / GPS, en hectares (ha)
-  profondeurCm: null,      // nombre : épaisseur de sol analysée, en centimètres (cm)
+  profondeurCm: 120,      // nombre : épaisseur de sol analysée, en centimètres (cm)
   densiteApparente: null,  // nombre : densité apparente du sol, en t/m³
   ph: null,                // nombre : pH eau
   azote: null,             // nombre : azote disponible, en kg N/ha
