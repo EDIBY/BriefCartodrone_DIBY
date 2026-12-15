@@ -87,3 +87,8 @@ footer {
 #contact{
   background-color: var(--colorPart);
 }
+
+.formContact {
+  display: flex;
+  flex-direction: column;
+}
