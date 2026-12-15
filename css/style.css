@@ -21,6 +21,8 @@
 :root {
   --couleurEntete : #5a5a5a76;
   --couleurFooter : #3C5739;
+  --colorPart : #EDE8E0;
+  --colorfont : #111011;
 }
 
 /* ===== BASE ===== */
@@ -79,3 +81,6 @@ footer {
 }
 
 /* ===== RESPONSIVE ===== */
+
+
+/* ==== Formulaire-contact ==== */
