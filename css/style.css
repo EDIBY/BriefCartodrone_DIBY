@@ -20,6 +20,7 @@
 /* ===== VARIABLES : charte graphique ===== */
 :root {
   --couleurEntete : #5a5a5a76;
+  --couleurFooter : #3C5739;
 }
 
 /* ===== BASE ===== */
@@ -55,7 +56,7 @@ header a{
 .menu {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 25px;
   padding-left: 0;
   list-style: none;
   
@@ -70,6 +71,11 @@ header a{
 
 
 /* ===== PIED DE PAGE ===== */
-
+footer {
+  display: flex;
+  justify-content: center;
+  background-color: var(--couleurFooter);
+  color: white;
+}
 
 /* ===== RESPONSIVE ===== */
