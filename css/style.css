@@ -37,19 +37,25 @@ header{
   background-color: var(--couleurEntete);
   gap: 8 px;
   border-radius: 50px;
-  max-width: 1200px; 
+  width: 75%;
+  min-width: 300px;
   justify-self: center;
+
 }
 
 header a{
   text-decoration: none;
+  color: white;
+  font-size: 2rem;
 }
 
-
+.menu a{
+  font-size: 1rem;
+}
 .menu {
   display: flex;
   align-items: center;
-  gap: 50px;
+  gap: 10px;
   padding-left: 0;
   list-style: none;
   
