@@ -19,7 +19,7 @@
 
 /* ===== VARIABLES : charte graphique ===== */
 :root {
-  --couleurEntete : #5A5A5A;
+  --couleurEntete : #5a5a5a76;
 }
 
 /* ===== BASE ===== */
@@ -30,6 +30,31 @@
 }
 
 /* ===== EN-TÊTE ET MENU ===== */
+header{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--couleurEntete);
+  gap: 8 px;
+  border-radius: 50px;
+  max-width: 1200px; 
+  justify-self: center;
+}
+
+header a{
+  text-decoration: none;
+}
+
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding-left: 0;
+  list-style: none;
+  
+}
+
 
 
 /* ===== CONTENU ===== */
