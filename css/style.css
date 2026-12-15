@@ -19,7 +19,7 @@
 
 /* ===== VARIABLES : charte graphique ===== */
 :root {
-  couleurbarrenavigation : #5A5A5A;
+  --couleurEntete : #5A5A5A;
 }
 
 /* ===== BASE ===== */
