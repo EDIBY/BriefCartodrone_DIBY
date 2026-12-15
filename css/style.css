@@ -83,4 +83,7 @@ footer {
 /* ===== RESPONSIVE ===== */
 
 
-/* ==== Formulaire-contact ==== */
+/* ==== Page-contact ==== */
+#contact{
+  background-color: var(--colorPart);
+}
