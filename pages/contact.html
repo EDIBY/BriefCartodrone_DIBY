@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
+  <meta name="description"
+    content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
   <title>Contact — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
     <a href="../index.html">CartoDrone</a>
@@ -27,17 +30,30 @@
 
   <main>
     <h1>Contact</h1>
-
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
       ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
       culture concernée…). Chaque champ a son <label>. La validation et les
       messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
     -->
+    <form class="formContact" id="formulaire-contact">
+      <p>Une question, un projet ou un besoin d'accompagnement.</p>
+      <label for="Prénom">Prénom(s) : </label>
+      <input type="text" id="Prénom" name="Prénom" required size="50">
+      <label for="Nom">Nom : </label>
+      <input type="text" id="Nom" name="Nom" required size="20">
+      <label for="Mail">Email : </label>
+      <input type="email" id="Mail" name="Mail" required size="40">
+      <label for="objet">Objet : </label>
+      <input type="text" id="objet" name="objet" required size="100">
+      <label for="Message">Message : </label>
+      <textarea name="Message" id="Message" rows="10" cols="100"></textarea>
+    </form>
   </main>
 
   <footer>
     <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>
