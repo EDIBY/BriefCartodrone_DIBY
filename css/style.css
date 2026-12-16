@@ -100,3 +100,7 @@ footer {
   color: var(--Beige_claire);
 }
 
+.bouton {
+  background-color: var(--Vert_foret-foncé);
+  color: var(--Beige_claire);
+}
