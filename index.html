@@ -16,7 +16,8 @@
   <header>
     <a href="index.html"  class="logo">CartoDrone</a>
     <nav aria-label="Menu principal" >
-      <ul class="menu">
+
+      <ul class="menu" id="menu-p">
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
         <li><a href="pages/fosse.html">Fosse pédologique</a></li>
@@ -26,6 +27,15 @@
         <li><a href="pages/contact.html">Contact</a></li>
       </ul>
     </nav>
+
+    <!-- Aficher le menu sur ecran de telephone-->
+       <button class="burger" type="button" aria-expanded="false" aria-controls="menu-p">
+        <span class="buger-barre" aria-hidden="true"></span>
+        <span class="burger-barre" aria-hidden="true"></span>
+        <span class="burger-barre" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+       </button>
+       
   </header>
 
   <main>
