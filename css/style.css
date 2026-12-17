@@ -119,3 +119,17 @@ h1{
   font-size: 21px;
   font-weight: bold;
 }
+
+.contact {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  background-color: var(--vert_Foret);
+  font-family: var(--family);
+  color: var(--Noir);
+  font-size: 22px;
+  margin-left: 20px;
+  border: solid 2px black;
+  border-radius: 10px;
+  min-width: 300px;
+}
