@@ -25,3 +25,22 @@
 
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
+const formulaireContact = document.querySelector('#formulaireContact');
+const champPrenom = document.querySelector('#Prénom');
+const champNom = document.querySelector('#Nom');
+const champMail = document.querySelector('#Mail');
+const champObjet = document.querySelector('#objet')
+const champMessage = document.querySelector('#Message');
+const confirmation = document.querySelector('#confirmation')
+
+formulaireContact.addEventListener('submit', (send) =>{
+    send.defaultPrevented();
+    let Prenom = champNom.value.trim();
+    let Nom = champNom.value.trim() ;
+    let email = champMail.value.trim();
+    let objet = champObjet.value.trim();
+
+    confirmation.textContent = `Merci ${Prenom} ${Nom} ! Un administrateur vous repondra bientôt`
+
+    formulaireContact.reset();
+})
