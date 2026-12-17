@@ -85,6 +85,12 @@ footer {
 
 
 /* ==== Page-contact ==== */
+
+h1{
+  margin-left: 18px ;
+  color: var(--Noir);
+}
+
 #contact{
   background-color: var(--Beige_claire);
 }
@@ -93,14 +99,14 @@ footer {
   display: flex;
   flex-direction: column;
   margin-left: 20px;
+  max-width: 1000px;
 }
 
-.confirmation {
+.formContact button {
   background-color: var(--Vert_foret-foncé);
   color: var(--Beige_claire);
-}
-
-.bouton {
-  background-color: var(--Vert_foret-foncé);
-  color: var(--Beige_claire);
+  max-width: 100px;
+  height: 30px;
+  margin-top: 20px;
+  border-radius: 8px;
 }
