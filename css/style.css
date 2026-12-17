@@ -19,7 +19,7 @@
 
 /* ===== VARIABLES : charte graphique ===== */
 :root {
-  --Gris : #5a5a5a76;
+  --Gris : #5a5a5ad3;
   --vert_Foret : #3C5739;
   --Beige_claire : #ede8e03b;
   --Noir : #111011;
@@ -71,7 +71,39 @@ header a{
   list-style: none; 
 }
 
+.burger{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: .6rem;
+  border: solid 2px white;
+  border-radius: .4rem;
+  background: none;
+  cursor: pointer;
+}
 
+.burger-barre{
+  width: 1.4rem;
+  height: 3px;
+  background-color: #fff;
+}
+
+.burger :focus-visible,
+.burger-barre :focus-visible,
+.menu a :focus-visible{
+  outline: 3px solid var(--jaune) ;
+  outline-offset: 2px;
+}
+
+/* ==== Texte lisible par les lecteurs d'ecran ===*/
+.sr-only{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 
 /* ===== CONTENU ===== */
 
