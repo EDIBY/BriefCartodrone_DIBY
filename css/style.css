@@ -21,7 +21,7 @@
 :root {
   --Gris : #5a5a5a76;
   --vert_Foret : #3C5739;
-  --Beige_claire : #ede8e01d;
+  --Beige_claire : #ede8e03b;
   --Noir : #111011;
   --Vert_foret-foncé : #293C23;
   --family : 'Cormorant Garamond', serif;
@@ -56,15 +56,15 @@ header a{
 }
 
 .menu a{
-  font-size: 1rem;
+  font-size: 1.1rem;
+  font-weight: bold;
 }
 .menu {
   display: flex;
   align-items: center;
-  gap: 25px;
+  gap: 35px;
   padding-left: 0;
-  list-style: none;
-  
+  list-style: none; 
 }
 
 
@@ -176,4 +176,8 @@ h1{
 }
 .contact2 img{
   margin-top: 5px;
+}
+
+.lcontact{
+  text-decoration: none;
 }
