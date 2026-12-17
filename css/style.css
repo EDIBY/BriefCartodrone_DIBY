@@ -35,6 +35,10 @@
   box-sizing: border-box;
 }
 
+/*Page index.html*/
+#index {
+  background-image: url(../images/vue_aérienne.jpg);
+}
 /* ===== EN-TÊTE ET MENU ===== */
 header{
   display: flex;
