@@ -231,5 +231,9 @@ h1{
 /* ==== Page accueil ====*/
 
 #h1index{
-  color: white;
+  color: var(--blanc_cassé);
+  margin-top: 200px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 148px;
 }
