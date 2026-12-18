@@ -33,7 +33,7 @@ const champObjet = document.querySelector('#objet')
 const champMessage = document.querySelector('#Message');
 const confirmation = document.querySelector('#confirmation')
 
-formulaireContact.addEventListener('submit', (send) =>{
+formulaireContact.addEventListener("submit", (send) =>{
     send.defaultPrevented();
     let Prenom = champNom.value.trim();
     let Nom = champNom.value.trim() ;
