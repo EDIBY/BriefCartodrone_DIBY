@@ -50,6 +50,8 @@ header{
   width: 90%;
   min-width: 380px;
   font-family: 'Times New Roman', Times, serif;
+ justify-self: center;
+ margin-top: 10px;
 }
 
 header a{
