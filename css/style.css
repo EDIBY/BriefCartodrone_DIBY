@@ -26,6 +26,7 @@
   --Vert_foret-foncé : #293C23;
   --family : 'Cormorant Garamond', serif;
   --jaune : #EAE8A9;
+  --blanc_cassé: #FAF6EF;
 }
 
 /* ===== BASE ===== */
@@ -227,4 +228,8 @@ h1{
   text-decoration: none;
 }
 
-/* Style du bouton burger*/
+/* ==== Page accueil ====*/
+
+#h1index{
+  color: white;
+}
