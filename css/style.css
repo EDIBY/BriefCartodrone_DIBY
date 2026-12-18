@@ -94,8 +94,9 @@ header a{
 }
 
 /* ===== CONTENU ===== */
-
-
+body{
+  margin: 0;
+}
 /* ===== FORMULAIRES ===== */
 
 
@@ -106,6 +107,7 @@ footer {
   background-color: var(--vert_Foret);
   color: white;
   font-family: var(--family);
+  width: auto;
 }
 
 /* ===== RESPONSIVE ===== */
