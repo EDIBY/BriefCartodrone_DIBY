@@ -36,9 +36,16 @@
   box-sizing: border-box;
 }
 
-/*Page index.html*/
-#index {
-  background-image: url(../images/vue_aérienne.jpg);
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  width: 100%;
+  height: 100%;
+  background-color: blue;
 }
 /* ===== EN-TÊTE ET MENU ===== */
 header{
