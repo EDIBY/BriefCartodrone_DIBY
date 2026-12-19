@@ -21,7 +21,7 @@
 :root {
   --Gris : #5a5a5ad3;
   --vert_Foret : #3C5739;
-  --Beige_claire : #ede8e03b;
+  --Beilge_claire : #ede8e03b;
   --Noir : #111011;
   --Vert_foret-foncé : #293C23;
   --family : 'Cormorant Garamond', serif;
@@ -44,8 +44,18 @@
 
 body{
   width: 100%;
+  height: 100vh;
+  background-color:var(--blanc_cassé);
+}
+
+.bg-video{
+  position: fixed;
+  width: 100%;
   height: 100%;
-  background-color: blue;
+  object-fit: cover;
+  top: 0;
+ bottom: 0;
+  z-index: -1;
 }
 /* ===== EN-TÊTE ET MENU ===== */
 header{
@@ -103,9 +113,7 @@ header a{
 }
 
 /* ===== CONTENU ===== */
-body{
-  margin: 0;
-}
+
 /* ===== FORMULAIRES ===== */
 
 
@@ -117,6 +125,8 @@ footer {
   color: white;
   font-family: var(--family);
   width: auto;
+  height: 60px;
+  align-items: center;
 }
 
 /* ===== RESPONSIVE ===== */
