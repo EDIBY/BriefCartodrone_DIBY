@@ -113,6 +113,40 @@ header a{
 }
 
 /* ===== CONTENU ===== */
+.fosse {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.slider{
+  width: 70%;
+  height: 800px;
+  overflow: hidden;
+}
+.slide img{
+  width: 100%;
+  height: 800px;
+}
+
+.text_F{
+  width: 40%;
+  border-right: 5px solid var(--Noir);
+}
+
+
+figure{
+  position: relative;
+  left: 0;
+  width: 300%;
+  animation: 10s slide infinite;
+}
+.slide{
+  position: relative;
+  float: left;
+   width: 33%;
+}
 
 /* ===== FORMULAIRES ===== */
 
@@ -153,47 +187,18 @@ footer {
   
 }
 
-.slider{
-  width: 100%;
-  height: 500px;
-  overflow: hidden;
-}
-
-.slide img{
-  width: 100%;
-  height: 500px;
-}
-
-figure{
-  position: relative;
-  left: 0;
-  width: 300%;
-  animation: 10s slide infinite;
-}
-.slide{
-  position: relative;
-  float: left;
-   width: 25%;
-}
 
 @keyframes slide{
   0% {
-    left: 0%;
-  }
-  18% {
-    left: 0%;
-  }
-  54% {
+    left: 0%;}
+  33% {
     left: -100%;
   }
-  72% {
+  66%{
     left: -200%;
   }
-  80% {
+  99% {
     left: -200%;
-  }
-  98% {
-    left: -100%;
   }
   100% {
     left: 0%;
