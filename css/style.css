@@ -117,12 +117,12 @@ header a{
   display: flex;
   flex-direction: row;
   margin-top: 15px;
-  gap: 15px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
 .slider{
-  width: 50%;
+  width: 51%;
   height: 400px;
   overflow: hidden;
 }
