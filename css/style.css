@@ -21,7 +21,7 @@
 :root {
   --Gris : #5a5a5ad3;
   --vert_Foret : #3C5739;
-  --Beilge_claire : #ede8e03b;
+  --Beilge_claire : #d0c3b021;
   --Noir : #111011;
   --Vert_foret-foncé : #293C23;
   --family : 'Cormorant Garamond', serif;
@@ -122,7 +122,7 @@ header a{
 
 .slider{
   width: 70%;
-  height: 800px;
+  height: 400px;
   overflow: hidden;
 }
 .slide img{
@@ -133,8 +133,22 @@ header a{
 .text_F{
   width: 40%;
   border-right: 5px solid var(--Noir);
+  background-color: var(--Beilge_claire);
+  font-family: var(--family);
+ padding-left: 15px;
+ line-height: 1.5;
 }
-
+ 
+.text_F p{
+  font-size: 1.25rem;
+  margin-top: 30px;
+  text-align: justify;
+  margin-right: 10px;
+}
+ .text_F h1 {
+  font-size: 2rem;
+  margin-top: 12px;
+ }
 
 figure{
   position: relative;
