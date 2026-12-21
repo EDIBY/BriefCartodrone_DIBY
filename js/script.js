@@ -19,7 +19,15 @@
 // =========================================================
 
 // ===== MENU =====
+const burger = document.querySelector(".burger")
+const menu = document.querySelector("#menu-p")
 
+burger.addEventListener("click", () =>{
+    menu.classList.toggle("ouvert");
+    const ouvert = menu.classList.toggle("ouvert")
+    burger.setAttribute("aria-expanded", ouvert)
+
+})
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
@@ -32,6 +40,7 @@ const champMail = document.querySelector('#Mail');
 const champObjet = document.querySelector('#objet')
 const champMessage = document.querySelector('#Message');
 const confirmation = document.querySelector('#confirmation')
+
 
 formulaireContact.addEventListener("submit", (send) =>{
     send.defaultPrevented();
