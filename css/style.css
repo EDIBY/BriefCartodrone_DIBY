@@ -116,26 +116,28 @@ header a{
 .fosse {
   display: flex;
   flex-direction: row;
-  justify-content: center;
   margin-top: 15px;
+  gap: 15px;
+  flex-wrap: wrap;
 }
 
 .slider{
-  width: 70%;
+  width: 50%;
   height: 400px;
   overflow: hidden;
 }
 .slide img{
   width: 100%;
-  height: 800px;
+  height: 400px;
 }
 
 .text_F{
-  width: 40%;
-  border-right: 5px solid var(--Noir);
+  width: 45%;
+  margin-left: 40px;
   background-color: var(--Beilge_claire);
   font-family: var(--family);
- padding-left: 15px;
+ border-radius: 20px;
+ padding-left: 10px;
  line-height: 1.5;
 }
  
@@ -159,7 +161,7 @@ figure{
 .slide{
   position: relative;
   float: left;
-   width: 33%;
+   width: 33.33%;
 }
 
 /* ===== FORMULAIRES ===== */
