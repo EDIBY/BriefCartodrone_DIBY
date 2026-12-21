@@ -24,7 +24,7 @@ const menu = document.querySelector("#menu-p")
 
 burger.addEventListener("click", () =>{
     menu.classList.toggle("ouvert");
-    const ouvert = menu.classList.toggle("ouvert")
+    const ouvert = menu.classList.contains("ouvert")
     burger.setAttribute("aria-expanded", ouvert)
 
 })
@@ -42,12 +42,13 @@ const champMessage = document.querySelector('#Message');
 const confirmation = document.querySelector('#confirmation')
 
 
-formulaireContact.addEventListener("submit", (send) =>{
-    send.defaultPrevented();
-    let Prenom = champNom.value.trim();
+formulaireContact.addEventListener("submit", () =>{
+    formulaireContact.preventDefault();
+    let Prenom = champPrenom.value.trim();
     let Nom = champNom.value.trim() ;
     let email = champMail.value.trim();
     let objet = champObjet.value.trim();
+    let message = champMessage.value.trim();
 
     confirmation.textContent = `Merci ${Prenom} ${Nom} ! Un administrateur vous repondra bientôt`
 
