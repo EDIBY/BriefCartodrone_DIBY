@@ -184,6 +184,11 @@ footer {
   display: none;
 }
 
+.menu.ouvert{
+  display: flex;
+  flex-direction: column;
+}
+
 @media(min-width:940px){
   .burger{
     display: none;
